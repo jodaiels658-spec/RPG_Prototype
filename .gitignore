@@ -36,3 +36,6 @@ Plugins/*/Intermediate/
 Config/DefaultEditorPerProjectUserSettings.ini
 .DS_Store
 Thumbs.db
+RPG_Prototype/Content/AnimalVarietyPack/
+RPG_Prototype/Content/UltraDynamicSky/
+RPG_Prototype/Content/Weapon_Pack/
