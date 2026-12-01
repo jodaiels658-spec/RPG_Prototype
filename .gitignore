@@ -14,11 +14,6 @@ DerivedDataCache/
 Intermediate/
 Saved/
 Build/
-Content/UltraDynamicSky/
-Content/AnimalVarietyPack/
-Content/Weapon_Pack/
-Content/ThirdParty/
-Content/Mixamo/
 *.pdb
 *.obj
 *.exp
@@ -39,3 +34,5 @@ Thumbs.db
 RPG_Prototype/Content/AnimalVarietyPack/
 RPG_Prototype/Content/UltraDynamicSky/
 RPG_Prototype/Content/Weapon_Pack/
+RPG_Prototype/Content/ThirdParty/
+RPG_Prototype/Content/Mixamo/
