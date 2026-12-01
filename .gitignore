@@ -14,7 +14,9 @@ DerivedDataCache/
 Intermediate/
 Saved/
 Build/
-Content/FAB/
+Content/UltraDynamicSky/
+Content/AnimalVarietyPack/
+Content/Weapon_Pack/
 Content/ThirdParty/
 Content/Mixamo/
 *.pdb
