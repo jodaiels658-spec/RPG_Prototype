@@ -4,7 +4,7 @@ An RPG prototype built as part of a learning course, extended with custom mechan
 
 **The project is implemented entirely in Blueprints** — no C++ code is used.
 
-**Engine note:** The learning course was based on Unreal Engine 4.27, but this project is being built from scratch on Unreal Engine 5.8.
+**Engine note:** The learning course was based on Unreal Engine 4.27, but this project is being built from scratch on Unreal Engine 5.8.4
 
 > **Note on version control:** The learning course did not include version control, and the project was not originally intended to be published on Git. Setting up this repository is my own initiative to demonstrate code structure and development practices.
 
