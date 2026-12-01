@@ -52,7 +52,7 @@ An RPG prototype built as part of a learning course, extended with custom mechan
 
 ##  Video
 
-**[Watch on YouTube](https://www.youtube.com/@yusufashurov2536)** — *placeholder link to my youtube channel; will be replaced with a project video*
+**[Watch on YouTube](https://www.youtube.com/@YDevlog)** — *placeholder link to my youtube channel; will be replaced with a project video*
 
 ---
 
@@ -127,7 +127,7 @@ RPG-прототип, созданный в рамках обучающего к
 
 ##  Видео
 
-**[Смотреть на YouTube](https://www.youtube.com/@yusufashurov2536)** — *временная ссылка на мой канал; будет заменена на видео о проекте*
+**[Смотреть на YouTube](https://www.youtube.com/@YDevlog)** — *временная ссылка на мой канал; будет заменена на видео о проекте*
 
 ---
 
