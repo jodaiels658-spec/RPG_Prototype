@@ -58,7 +58,7 @@ An RPG prototype built as part of a learning course, extended with custom mechan
 
 ##  Note on Assets
 
-This repository contains only source code and original assets created by myself. Third-party assets from Fab, Mixamo and other content are excluded from version control for licensing reasons. The `Content/FAB/`, `Content/Mixamo/`, `Content/ThirdParty/` folder is ignored via `.gitignore`.
+This repository contains only source code and original assets created by myself. Third-party assets from Fab, Mixamo and other content are excluded from version control for licensing reasons. The `Content/UltraDynamicSky/`, `Content/AnimalVarietyPack/`, `Content/Weapon_Pack/` `Content/Mixamo/`, `Content/ThirdParty/` folder is ignored via `.gitignore`.
 
 To run the project with full visuals, you must own the third-party assets used in the build.
 
